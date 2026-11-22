@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-15T21:44:24+00:00",
- "count": 387,
+ "generated": "2026-11-22T22:30:01+00:00",
+ "count": 388,
  "items": [
   {
    "id": 1778,
@@ -548,6 +548,11 @@
    "kind": "variation"
   },
   {
+   "id": 14487,
+   "sku": "WS021",
+   "kind": "variation"
+  },
+  {
    "id": 14488,
    "sku": "WS002",
    "kind": "variation"
@@ -565,11 +570,6 @@
   {
    "id": 14491,
    "sku": "GR301",
-   "kind": "variation"
-  },
-  {
-   "id": 14492,
-   "sku": "GR116",
    "kind": "variation"
   },
   {
@@ -595,11 +595,6 @@
   {
    "id": 14497,
    "sku": "GR91",
-   "kind": "variation"
-  },
-  {
-   "id": 14498,
-   "sku": "GR83-14Y-B.Topaz",
    "kind": "variation"
   },
   {
@@ -1408,11 +1403,6 @@
    "kind": "variation"
   },
   {
-   "id": 14727,
-   "sku": "PN193",
-   "kind": "variation"
-  },
-  {
    "id": 14728,
    "sku": "PN176",
    "kind": "variation"
@@ -1545,11 +1535,6 @@
   {
    "id": 14766,
    "sku": "PN156-9k",
-   "kind": "variation"
-  },
-  {
-   "id": 14767,
-   "sku": "PN84",
    "kind": "variation"
   },
   {
@@ -1803,6 +1788,11 @@
    "kind": "variation"
   },
   {
+   "id": 17196,
+   "sku": "BR122-BlueTopaz",
+   "kind": "variation"
+  },
+  {
    "id": 17199,
    "sku": "GR307",
    "kind": "variation"
@@ -1873,8 +1863,18 @@
    "kind": "simple"
   },
   {
+   "id": 17589,
+   "sku": "ER130-BlueTopaz",
+   "kind": "simple"
+  },
+  {
    "id": 17590,
    "sku": "ER126-W.Topaz",
+   "kind": "simple"
+  },
+  {
+   "id": 17591,
+   "sku": "ER130-C.Emerald",
    "kind": "simple"
   },
   {
@@ -1931,6 +1931,11 @@
    "id": 17779,
    "sku": "GR308",
    "kind": "variation"
+  },
+  {
+   "id": 17787,
+   "sku": "PNG194",
+   "kind": "simple"
   },
   {
    "id": 18134,
