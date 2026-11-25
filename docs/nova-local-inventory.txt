@@ -94,7 +94,7 @@ gla_14456	Nova Collection Thapae	in stock
 gla_14457	Nova Collection Thapae	in stock
 gla_14461	Nova Collection Thapae	in stock
 gla_14462	Nova Collection Thapae	in stock
-gla_14463	Nova Collection Thapae	in stock
+gla_14463	Nova Collection Thapae	out of stock
 gla_14464	Nova Collection Thapae	in stock
 gla_14465	Nova Collection Thapae	in stock
 gla_14466	Nova Collection Thapae	in stock
@@ -347,7 +347,7 @@ gla_17162	Nova Collection Thapae	out of stock
 gla_17164	Nova Collection Thapae	in stock
 gla_17166	Nova Collection Thapae	in stock
 gla_17170	Nova Collection Thapae	in stock
-gla_17172	Nova Collection Thapae	in stock
+gla_17172	Nova Collection Thapae	out of stock
 gla_17176	Nova Collection Thapae	in stock
 gla_17179	Nova Collection Thapae	out of stock
 gla_17181	Nova Collection Thapae	in stock
