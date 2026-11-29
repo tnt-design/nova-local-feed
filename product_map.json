@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22T22:30:01+00:00",
+ "generated": "2026-11-29T23:11:42+00:00",
  "count": 388,
  "items": [
   {
@@ -475,11 +475,6 @@
   {
    "id": 14462,
    "sku": "R232-Moonstone",
-   "kind": "variation"
-  },
-  {
-   "id": 14463,
-   "sku": "R232-Garnet",
    "kind": "variation"
   },
   {
@@ -1743,11 +1738,6 @@
    "kind": "variation"
   },
   {
-   "id": 17172,
-   "sku": "ER127-Iolite",
-   "kind": "simple"
-  },
-  {
    "id": 17176,
    "sku": "R191-RedSap",
    "kind": "variation"
@@ -1940,6 +1930,16 @@
   {
    "id": 18134,
    "sku": "GR309-14W-Aquamarine",
+   "kind": "variation"
+  },
+  {
+   "id": 18162,
+   "sku": "GR116N",
+   "kind": "variation"
+  },
+  {
+   "id": 18164,
+   "sku": "GR49N",
    "kind": "variation"
   }
  ]
