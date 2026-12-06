@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T23:11:42+00:00",
- "count": 388,
+ "generated": "2026-12-06T23:16:02+00:00",
+ "count": 389,
  "items": [
   {
    "id": 1778,
@@ -1088,11 +1088,6 @@
    "kind": "variation"
   },
   {
-   "id": 14643,
-   "sku": "BR101",
-   "kind": "variation"
-  },
-  {
    "id": 14644,
    "sku": "BR121-M",
    "kind": "variation"
@@ -1130,11 +1125,6 @@
   {
    "id": 14655,
    "sku": "BR81-BlueTopaz",
-   "kind": "variation"
-  },
-  {
-   "id": 14657,
-   "sku": "BR69-M",
    "kind": "variation"
   },
   {
@@ -1743,6 +1733,11 @@
    "kind": "variation"
   },
   {
+   "id": 17177,
+   "sku": "PN192W",
+   "kind": "simple"
+  },
+  {
    "id": 17179,
    "sku": "GR95-SOL-Pt-0.40ct",
    "kind": "simple"
@@ -1940,6 +1935,16 @@
   {
    "id": 18164,
    "sku": "GR49N",
+   "kind": "variation"
+  },
+  {
+   "id": 18193,
+   "sku": "BRG123-14kY-Ruby",
+   "kind": "simple"
+  },
+  {
+   "id": 18205,
+   "sku": "R282-FancySapphire",
    "kind": "variation"
   }
  ]
