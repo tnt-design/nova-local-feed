@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T23:16:02+00:00",
- "count": 389,
+ "generated": "2026-12-14T07:06:58+00:00",
+ "count": 390,
  "items": [
   {
    "id": 1778,
@@ -1945,6 +1945,11 @@
   {
    "id": 18205,
    "sku": "R282-FancySapphire",
+   "kind": "variation"
+  },
+  {
+   "id": 18474,
+   "sku": "R282-YellowSapphire",
    "kind": "variation"
   }
  ]
