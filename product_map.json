@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T07:06:58+00:00",
- "count": 390,
+ "generated": "2026-12-27T21:27:38+00:00",
+ "count": 384,
  "items": [
   {
    "id": 1778,
@@ -523,11 +523,6 @@
    "kind": "variation"
   },
   {
-   "id": 14478,
-   "sku": "R272-sm-14R",
-   "kind": "variation"
-  },
-  {
    "id": 14479,
    "sku": "R194-sm",
    "kind": "variation"
@@ -703,11 +698,6 @@
    "kind": "variation"
   },
   {
-   "id": 14523,
-   "sku": "R286-BlueTopaz",
-   "kind": "variation"
-  },
-  {
    "id": 14524,
    "sku": "R282-L-Sapphire",
    "kind": "variation"
@@ -825,11 +815,6 @@
   {
    "id": 14555,
    "sku": "R281-Amethyst",
-   "kind": "variation"
-  },
-  {
-   "id": 14556,
-   "sku": "R02-Garnet",
    "kind": "variation"
   },
   {
@@ -1379,7 +1364,7 @@
   },
   {
    "id": 14724,
-   "sku": "PN186-PinkSapphire",
+   "sku": "PN186-Ruby-PinkSapphire",
    "kind": "variation"
   },
   {
@@ -1420,11 +1405,6 @@
   {
    "id": 14744,
    "sku": "PN59-WhiteTopaz",
-   "kind": "variation"
-  },
-  {
-   "id": 14745,
-   "sku": "PN56",
    "kind": "variation"
   },
   {
@@ -1603,11 +1583,6 @@
    "kind": "simple"
   },
   {
-   "id": 17108,
-   "sku": "R301-WhiteSap",
-   "kind": "variation"
-  },
-  {
    "id": 17111,
    "sku": "ER125-Ruby",
    "kind": "simple"
@@ -1723,11 +1698,6 @@
    "kind": "variation"
   },
   {
-   "id": 17170,
-   "sku": "R302-Sap-White Sap",
-   "kind": "variation"
-  },
-  {
    "id": 17176,
    "sku": "R191-RedSap",
    "kind": "variation"
@@ -1798,11 +1768,6 @@
    "kind": "variation"
   },
   {
-   "id": 17212,
-   "sku": "R229 rd Garnet",
-   "kind": "simple"
-  },
-  {
    "id": 17218,
    "sku": "GR97-lg-Ruby",
    "kind": "variation"
@@ -1854,7 +1819,7 @@
   },
   {
    "id": 17590,
-   "sku": "ER126-W.Topaz",
+   "sku": "ER126-WhiteTopaz",
    "kind": "simple"
   },
   {
@@ -1951,6 +1916,11 @@
    "id": 18474,
    "sku": "R282-YellowSapphire",
    "kind": "variation"
+  },
+  {
+   "id": 18540,
+   "sku": "ERG108-14Y-Ruby",
+   "kind": "simple"
   }
  ]
 }
